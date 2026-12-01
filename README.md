@@ -4,10 +4,10 @@ Team project for **FE 535 Introduction to Financial Risk Management**, Stevens I
 
 This update covers **Questions 1 and 2** of Project 2. All code is in `FE_535_P2.ipynb`, with written answers in markdown cells below the cell they refer to.
 
-| Question | Topic | Points |
-|---|---|---|
-| 1 | Bond portfolio management: pricing, implied yields, duration, rate shocks, duration targeting | 60 |
-| 2 | Forward contracts and no-arbitrage pricing: forward prices, Monte Carlo, replication, arbitrage | 60 |
+| Question | Topic
+|---|---|
+| 1 | Bond portfolio management: pricing, implied yields, duration, rate shocks, duration targeting
+| 2 | Forward contracts and no-arbitrage pricing: forward prices, Monte Carlo, replication, arbitrage
 
 ## Files
 
